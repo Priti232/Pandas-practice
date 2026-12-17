@@ -1,0 +1,19 @@
+1-select specific column
+2-filter rows
+3-combine multiple conditions
+
+1-square brackets
+2-boolean conditions
+
+selecting column
+1- a series
+2- dataframe multiple column of data
+
+filtering rows
+boolean indexing 
+
+#based on single conditions
+filtering_Rows=df[df["salary"]>50000]
+
+#combine mulitple rows
+filtering_Rows=df[(df["column1"]>50000) & (df["column2"]<80000)]
