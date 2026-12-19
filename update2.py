@@ -8,3 +8,9 @@ Data={
 }
 
 df=pd.DataFrame(Data)
+print(df)
+
+#increasing salary by 5 percentage
+
+df["Bonus"]=df["salary"]*0.1
+print(df)
