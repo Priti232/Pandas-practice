@@ -9,3 +9,10 @@ data={
 df=pd.DataFrame(data)
 grouped=df.groupby["Age"]["Salary"].sum()
 print(grouped)
+
+""" df.groupby("Age")
+ like   age=22>[45000]
+    age=28[50000,48000]
+    age=34[60000,52000]
+    
+"""
